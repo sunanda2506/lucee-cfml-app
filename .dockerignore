@@ -1,0 +1,7 @@
+.git
+.github
+README.md
+LICENSE
+output
+node_modules
+*.log
