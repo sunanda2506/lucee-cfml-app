@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  lucee:
+    build: .
+    container_name: lucee-cfml-app
+    ports:
+      - "8888:8888"
+    environment:
+      LUCEE_LOGGING_FORCE_APPENDER: console
+      LUCEE_LOGGING_FORCE_LEVEL: info
+    volumes:
+      - ./src:/var/www
